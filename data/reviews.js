@@ -1,0 +1,107 @@
+export const reviewsData = {
+  summary: {
+    averageRating: 4.7,
+    totalReviews: 150,
+    platform: 'Google',
+    distribution: { 5: 110, 4: 25, 3: 10, 2: 3, 1: 2 },
+  },
+  reviews: [
+    {
+      id: 1,
+      name: 'Shivangi Maurya',
+      rating: 5,
+      text: 'Dr with good experience and provide best treatment. Good staff.',
+      date: '2 weeks ago',
+      avatar: 'SM',
+      service: 'Root Canal',
+    },
+    {
+      id: 2,
+      name: 'Priya Patel',
+      rating: 5,
+      text: 'Very nice clinic with modern facilities. Dr. Krishna explained everything clearly before starting the treatment. My teeth cleaning was done quickly and painlessly. Highly recommended!',
+      date: '1 month ago',
+      avatar: 'PP',
+      service: 'Teeth Cleaning',
+    },
+    {
+      id: 3,
+      name: 'Rajesh Gupta',
+      rating: 5,
+      text: 'Excellent experience with my dental implant procedure. The clinic is very clean and well-maintained. Dr. Sharma is very skilled and the entire team made me feel comfortable throughout the treatment.',
+      date: '3 weeks ago',
+      avatar: 'RG',
+      service: 'Dental Implants',
+    },
+    {
+      id: 4,
+      name: 'Anita Deshmukh',
+      rating: 4,
+      text: 'Good clinic for dental treatment. Got my braces done here and very happy with the progress so far. Staff is cooperative and the doctor takes time to explain everything. Only minor wait time sometimes.',
+      date: '1 month ago',
+      avatar: 'AD',
+      service: 'Braces',
+    },
+    {
+      id: 5,
+      name: 'Mohammed Shaikh',
+      rating: 5,
+      text: 'Had an emergency toothache late evening and Dr. Krishna accommodated me right away. The pain was unbearable but he handled it so gently. Got immediate relief. Thank you so much!',
+      date: '2 months ago',
+      avatar: 'MS',
+      service: 'Emergency Care',
+    },
+    {
+      id: 6,
+      name: 'Sneha Kulkarni',
+      rating: 5,
+      text: 'Got teeth whitening done for my wedding and the results were amazing! My teeth became several shades brighter in just one sitting. The staff was very friendly and professional. Worth every rupee.',
+      date: '3 months ago',
+      avatar: 'SK',
+      service: 'Teeth Whitening',
+    },
+    {
+      id: 7,
+      name: 'Vikram Joshi',
+      rating: 4,
+      text: 'Took my 6-year-old daughter for her first dental check-up. Dr. Krishna was very patient with her and made the whole experience fun. She actually wants to go back! Great with kids.',
+      date: '2 months ago',
+      avatar: 'VJ',
+      service: 'Kids Dentistry',
+    },
+    {
+      id: 8,
+      name: 'Deepa Nair',
+      rating: 5,
+      text: 'I was very nervous about my root canal but Dr. Krishna made it completely painless. The procedure was smooth and I didn\'t feel any discomfort. The clinic is hygienic and uses latest equipment. Very satisfied with the treatment.',
+      date: '1 month ago',
+      avatar: 'DN',
+      service: 'Root Canal',
+    },
+  ],
+};
+
+export const galleryData = {
+  clinic: [
+    {
+      src: '/images/hero-clinic.png',
+      alt: 'Modern Dental Treatment Room',
+      category: 'clinic',
+    },
+    {
+      src: '/images/clinic-interior.png',
+      alt: 'Clinic Reception & Waiting Area',
+      category: 'clinic',
+    },
+    {
+      src: '/images/dental-equipment.png',
+      alt: 'Advanced Dental Equipment',
+      category: 'equipment',
+    },
+    {
+      src: '/images/happy-smile.png',
+      alt: 'Beautiful Healthy Smile',
+      category: 'results',
+    },
+  ],
+};
